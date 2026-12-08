@@ -21,7 +21,7 @@
     "init-project": "vite-node lib/build/init.ts"
   },
   "dependencies": {
-    "@extport/sdk": "^0.0.12",
+    "@extport/sdk": "^0.0.13",
     "@tailwindcss/vite": "^4.3.5",
     "@webext-core/messaging": "^4.0.1",
     "class-variance-authority": "^0.7.1",
